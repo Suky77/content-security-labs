@@ -1,0 +1,45 @@
+{
+  "disclaimer": "P0 Dummy 检测器：分数由文件哈希生成，仅用于验证系统链路，不代表真实鉴别能力。",
+  "files": [
+    {
+      "file": "text_real.txt",
+      "modality": "text",
+      "target": "真实",
+      "p_ai": 0.1366,
+      "p_tamper": 0.1831,
+      "verdict": "真实",
+      "attempts": 1,
+      "sha256_note": "Dummy 分数由内容哈希生成；追加后缀用于演示不同判定区间"
+    },
+    {
+      "file": "image_ai.png",
+      "modality": "image",
+      "target": "AI生成",
+      "p_ai": 0.8183,
+      "p_tamper": 0.0701,
+      "verdict": "AI生成",
+      "attempts": 1,
+      "sha256_note": "Dummy 分数由内容哈希生成；追加后缀用于演示不同判定区间"
+    },
+    {
+      "file": "audio_real.wav",
+      "modality": "audio",
+      "target": "真实",
+      "p_ai": 0.1886,
+      "p_tamper": 0.0532,
+      "verdict": "真实",
+      "attempts": 1,
+      "sha256_note": "Dummy 分数由内容哈希生成；追加后缀用于演示不同判定区间"
+    },
+    {
+      "file": "video_suspicious.mp4",
+      "modality": "video",
+      "target": "存疑",
+      "p_ai": 0.5029,
+      "p_tamper": 0.0821,
+      "verdict": "存疑",
+      "attempts": 2,
+      "sha256_note": "Dummy 分数由内容哈希生成；追加后缀用于演示不同判定区间"
+    }
+  ]
+}

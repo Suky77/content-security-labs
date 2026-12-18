@@ -1,0 +1,6 @@
+# 2026-12 归档复验环境：Python 3.13.9 / torch 2.6.0+cu124 / torchvision 0.21.0+cu124
+# CUDA 版请按 PyTorch 官网选择与本机驱动匹配的安装源；CPU 环境也可运行，但更慢。
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.3.5
+matplotlib==3.10.6

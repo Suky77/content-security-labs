@@ -1,0 +1,20 @@
+# 文本、图像、视频、音频主方案依赖（音频另需 librosa/soundfile；基线无需全部重依赖）。
+# 纯 TF-IDF、纯取证基线只需前四项与 Pillow；主方案另需 torch、transformers、matplotlib。
+joblib==1.5.2
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+torch>=2.6
+transformers>=5.0
+matplotlib>=3.8
+Pillow==12.0.0
+opencv-python==4.11.0
+librosa>=1.0
+soundfile>=0.14
+
+# 本机实测版本：torch 2.6.0+cu124、transformers 5.9.0、matplotlib 3.10.6。
+# GPT-2、CLIP 权重不随包分发，优先复用项目缓存或用户标准 Hugging Face 缓存。
+# OpenCV 本机实测版本 4.11.0（requirements 文件按兼容范围声明）。
+# wav2vec2-base 权重仅保存在用户 Hugging Face 缓存，不复制进项目。
+
+# 历史多阶段实验脚本及更细的依赖分组未随本最终精简包分发。

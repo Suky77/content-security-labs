@@ -1,0 +1,27 @@
+The rapid development of the Internet has given rise to new domains and applications that have grown more popular and are currently in use by more than 8 billion people around the world -- including a new and increasingly sophisticated web search app.
+
+The latest update to the "Popular Website" web search application "Web" has been in the works since November 2013. The major change in the "Popular Website" software development environment is that the web search software development team has become more active as it gets more involved in the development of such applications and tools. The latest update is now available at this link.
+
+Some of the new applications added on the latest update are:
+
+Web: "Popular App (Web)" has been developed for mobile developers using a combination of Web and Android apps, using the Google Assistant.
+
+Tizen: "Popular App For Android Developers" features a wide variety of mobile apps to enhance the look of the Android mobile web browser.
+
+XDA: "Popular Apps For Linux Developers" is an application that provides a "simple interface to connect the browser to the phone through your Android device to let you know by pressing either X or Ctrl+Alt+D for a message or command input menu..."
+
+Open Source: "Popular Apps for Debian Developers" provides a simple interface for use in making web applications from simple to complex Web browsers.
+
+What's new in the last version of the Popular Web App includes:
+
+- Many functionality improvements
+
+- Improved API performance
+
+- Better compatibility with older versions of the "Popular Apps" software
+
+- All "Open" and "Relative" pages have been updated to support many desktop and mobile browsers
+
+- The search engine on "Popular Apps" has been redesigned, allowing some pages to work as search results (e.g., the "Popular Shopping" list and so on), while leaving others as search results for more demanding pages such as the "Popular Apps" menu
+
+A big addition in the "Popular Apps" Web App has been added (from my previous blog post above) to the Google Assistant (more information "More and more websites to choose from). The Google Assistant is a lightweight

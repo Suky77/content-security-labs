@@ -1,0 +1,128 @@
+[
+  {
+    "all_tokens": 113,
+    "used_tokens": 113,
+    "fake_probability": 0.9998263716697693,
+    "real_probability": 0.00017371699505019933,
+    "name": "task1_greedy",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 113,
+    "used_tokens": 113,
+    "fake_probability": 0.9997830986976624,
+    "real_probability": 0.00021689035929739475,
+    "name": "task2_baseline",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 113,
+    "used_tokens": 113,
+    "fake_probability": 0.9998171925544739,
+    "real_probability": 0.00018278545758221298,
+    "name": "task2_temperature_low",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 112,
+    "used_tokens": 112,
+    "fake_probability": 0.8796663880348206,
+    "real_probability": 0.12033359706401825,
+    "name": "task2_temperature_high",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 113,
+    "used_tokens": 113,
+    "fake_probability": 0.999826967716217,
+    "real_probability": 0.00017304100038018078,
+    "name": "task2_top_k_3",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 104,
+    "used_tokens": 104,
+    "fake_probability": 0.9998255372047424,
+    "real_probability": 0.00017453984764870256,
+    "name": "task2_top_p_075",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 463,
+    "used_tokens": 463,
+    "fake_probability": 0.9998244643211365,
+    "real_probability": 0.00017556802777107805,
+    "name": "task4_fake_long_1",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 459,
+    "used_tokens": 459,
+    "fake_probability": 0.9997712969779968,
+    "real_probability": 0.00022866488143336028,
+    "name": "task4_fake_long_2",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 456,
+    "used_tokens": 456,
+    "fake_probability": 0.9997772574424744,
+    "real_probability": 0.00022275527589954436,
+    "name": "task4_fake_long_3",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 459,
+    "used_tokens": 459,
+    "fake_probability": 0.9997233748435974,
+    "real_probability": 0.00027657762984745204,
+    "name": "task4_fake_long_4",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 455,
+    "used_tokens": 455,
+    "fake_probability": 0.9997147917747498,
+    "real_probability": 0.0002852015313692391,
+    "name": "task4_fake_long_5",
+    "label": "fake",
+    "truncated": false
+  },
+  {
+    "all_tokens": 897,
+    "used_tokens": 510,
+    "fake_probability": 0.00016889155085664243,
+    "real_probability": 0.9998310804367065,
+    "name": "real_detection.md",
+    "label": "real",
+    "truncated": true
+  },
+  {
+    "all_tokens": 619,
+    "used_tokens": 510,
+    "fake_probability": 0.0001703507441561669,
+    "real_probability": 0.9998296499252319,
+    "name": "real_README.md",
+    "label": "real",
+    "truncated": true
+  },
+  {
+    "all_tokens": 591,
+    "used_tokens": 510,
+    "fake_probability": 0.00016764234169386327,
+    "real_probability": 0.999832272529602,
+    "name": "real_detector_README.md",
+    "label": "real",
+    "truncated": true
+  }
+]

@@ -1,0 +1,5 @@
+# 2026-12 归档复验环境：Python 3.13.9 / transformers 5.9.0
+torch==2.6.0
+transformers==5.9.0
+numpy==2.3.5
+matplotlib==3.10.6

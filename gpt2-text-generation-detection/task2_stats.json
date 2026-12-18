@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "chars": 550,
+    "words": 93,
+    "ttr": 0.7204301075268817,
+    "distinct_2": 0.9565217391304348,
+    "rep_3": 0.0,
+    "tokens": 111,
+    "mean_nll": 2.4561591148376465,
+    "ppl": 11.659940719604492,
+    "text": "The importance of protecting personal information in the digital age is growing.\"\n\n\"Today, our data is increasingly used in an increasingly sophisticated and complex world where no one wants to be tracked,\" Hodge told Reuters. \"When most people are not in control of their own personal information, it brings a massive amount of personal risk.\"\n\nThe rise of personal data rights in other countries such as Australia and Saudi Arabia, where the law is being challenged in the US, could have a major impact on data security.\n\nA report in the Royal Bank"
+  },
+  "temperature_low": {
+    "chars": 519,
+    "words": 92,
+    "ttr": 0.6413043478260869,
+    "distinct_2": 0.9230769230769231,
+    "rep_3": 0.011111111111111072,
+    "tokens": 111,
+    "mean_nll": 1.4232816696166992,
+    "ppl": 4.15071964263916,
+    "text": "The importance of protecting personal information in the digital age is clear.\"\n\n\"We have a lot of work to do to protect our privacy,\" she said. \"What we have to do is make sure that we have the right tools and the right tools to protect it from the Internet.\"\n\nThe U.S. Department of Justice's Office of Civil Rights has launched a lawsuit against Google over the company's privacy policies, which it said violate the First Amendment. Google has not responded to multiple requests for comment.\n\nGoogle has said it will"
+  },
+  "temperature_high": {
+    "chars": 638,
+    "words": 96,
+    "ttr": 0.75,
+    "distinct_2": 0.9894736842105263,
+    "rep_3": 0.0,
+    "tokens": 110,
+    "mean_nll": 3.7623512744903564,
+    "ppl": 43.049530029296875,
+    "text": "The importance of protecting personal information in the digital age is growing.\"\n\n\"Today, our data is increasingly vital in an eucalyptic environment with the increasing demands for public sector security. As well as securing individual information from intrusion on your personal privacy, it may also protect your correspondence and communications stored here from third parties using various personal and government services. So when we come across your information or communications or personal or personal issues, be sure for a detailed explanation. I look after every personal data file because of my privacy.\" So what happens about"
+  },
+  "top_k_3": {
+    "chars": 589,
+    "words": 95,
+    "ttr": 0.7684210526315789,
+    "distinct_2": 0.9787234042553191,
+    "rep_3": 0.0,
+    "tokens": 111,
+    "mean_nll": 1.6361918449401855,
+    "ppl": 5.135575294494629,
+    "text": "The importance of protecting personal information in the digital age is clear,\" said the report's lead author, Dr. David S. Siegel, director of the Center for Digital Democracy at the New York University School of Law. \"We must protect the right of individuals to know their personal information and to protect their privacy.\"\n\nSiegel and his colleagues analyzed data from more than 1 million people who have been charged or charged with crimes in the past three years, using a database that has been developed for the National Instant Criminal Background Check System, which allows police"
+  },
+  "top_p_075": {
+    "chars": 502,
+    "words": 86,
+    "ttr": 0.6976744186046512,
+    "distinct_2": 0.9647058823529412,
+    "rep_3": 0.011904761904761862,
+    "tokens": 102,
+    "mean_nll": 1.619112491607666,
+    "ppl": 5.04860782623291,
+    "text": "The importance of protecting personal information in the digital age is growing,\" said Preet Bharara, U.S. Attorney for the Southern District of New York. \"It's time to address the fact that data is now more valuable than ever before, and that we have a responsibility to do so. Our goal is to prevent cyber criminals and other criminals from using our personal information to gain access to our financial and personal information, to steal our secrets, and to use it for criminal activity.\"\n\nRead More"
+  }
+}

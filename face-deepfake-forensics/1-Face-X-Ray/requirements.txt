@@ -1,0 +1,12 @@
+numpy
+opencv-python
+scikit-image
+dlib
+Pillow
+imageio
+imgaug
+tqdm
+yacs
+torch
+torchvision
+torchmetrics==0.8.2

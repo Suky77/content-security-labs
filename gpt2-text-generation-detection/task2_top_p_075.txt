@@ -1,0 +1,8 @@
+实验组：top_p_075
+Temperature：1.0
+Top-k：50
+Top-p：0.75
+
+The importance of protecting personal information in the digital age is growing," said Preet Bharara, U.S. Attorney for the Southern District of New York. "It's time to address the fact that data is now more valuable than ever before, and that we have a responsibility to do so. Our goal is to prevent cyber criminals and other criminals from using our personal information to gain access to our financial and personal information, to steal our secrets, and to use it for criminal activity."
+
+Read More

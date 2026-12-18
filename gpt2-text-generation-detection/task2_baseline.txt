@@ -1,0 +1,12 @@
+实验组：baseline
+Temperature：1.0
+Top-k：50
+Top-p：1.0
+
+The importance of protecting personal information in the digital age is growing."
+
+"Today, our data is increasingly used in an increasingly sophisticated and complex world where no one wants to be tracked," Hodge told Reuters. "When most people are not in control of their own personal information, it brings a massive amount of personal risk."
+
+The rise of personal data rights in other countries such as Australia and Saudi Arabia, where the law is being challenged in the US, could have a major impact on data security.
+
+A report in the Royal Bank

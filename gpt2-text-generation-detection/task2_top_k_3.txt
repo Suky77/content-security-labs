@@ -1,0 +1,8 @@
+实验组：top_k_3
+Temperature：1.0
+Top-k：3
+Top-p：1.0
+
+The importance of protecting personal information in the digital age is clear," said the report's lead author, Dr. David S. Siegel, director of the Center for Digital Democracy at the New York University School of Law. "We must protect the right of individuals to know their personal information and to protect their privacy."
+
+Siegel and his colleagues analyzed data from more than 1 million people who have been charged or charged with crimes in the past three years, using a database that has been developed for the National Instant Criminal Background Check System, which allows police

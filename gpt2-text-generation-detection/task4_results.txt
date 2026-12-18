@@ -1,0 +1,30 @@
+=== 1. 样例文本检测结果（与 Web UI 的 HTTP 接口一致） ===
+样本                          真实类别      总token   使用token    fake概率    real概率  判定
+task1_greedy                fake           113       113    99.98%     0.02%  FAKE
+task2_baseline              fake           113       113    99.98%     0.02%  FAKE
+task2_temperature_low       fake           113       113    99.98%     0.02%  FAKE
+task2_temperature_high      fake           112       112    87.97%    12.03%  FAKE
+task2_top_k_3               fake           113       113    99.98%     0.02%  FAKE
+task2_top_p_075             fake           104       104    99.98%     0.02%  FAKE
+task4_fake_long_1           fake           463       463    99.98%     0.02%  FAKE
+task4_fake_long_2           fake           459       459    99.98%     0.02%  FAKE
+task4_fake_long_3           fake           456       456    99.98%     0.02%  FAKE
+task4_fake_long_4           fake           459       459    99.97%     0.03%  FAKE
+task4_fake_long_5           fake           455       455    99.97%     0.03%  FAKE
+real_detection.md           real           897       510     0.02%    99.98%  REAL
+real_README.md              real           619       510     0.02%    99.98%  REAL
+real_detector_README.md     real           591       510     0.02%    99.98%  REAL
+
+=== 2. 文本长度实验（按 token 数截取前缀） ===
+    长度   fake样本数        fake样本判为fake均值   real样本数        real样本判为fake均值     准确率
+     5         5                95.36%         3                99.89%   62.5%
+    10         5                65.24%         3                63.44%   75.0%
+    20         5                70.26%         3                43.19%   75.0%
+    30         5                75.26%         3                42.38%   75.0%
+    50         5                76.88%         3                52.07%   62.5%
+    75         5                96.25%         3                49.69%   75.0%
+   100         5                99.50%         3                55.73%   75.0%
+   150         5                99.96%         3                10.62%  100.0%
+   200         5                99.97%         3                 0.46%  100.0%
+   300         5                99.97%         3                 0.02%  100.0%
+   400         5                99.97%         3                 0.02%  100.0%

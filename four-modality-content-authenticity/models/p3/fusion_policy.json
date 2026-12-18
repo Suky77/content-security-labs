@@ -1,0 +1,72 @@
+{
+  "image": {
+    "policy": "average",
+    "branches": [
+      "forensic_std",
+      "clip_std"
+    ],
+    "note": "参数自由，避免小样本拟合过拟合"
+  },
+  "video": {
+    "policy": "fitted_logit",
+    "branches": [
+      "stats",
+      "clip_prob",
+      "frame_prob"
+    ],
+    "weights": [
+      0.0922,
+      0.7504,
+      2.8884
+    ],
+    "intercept": 0.1554,
+    "per_fold": [
+      {
+        "fold": 0,
+        "weights": [
+          0.0823,
+          0.8498,
+          3.0596
+        ],
+        "intercept": 0.5187
+      },
+      {
+        "fold": 1,
+        "weights": [
+          0.1562,
+          0.6481,
+          2.8408
+        ],
+        "intercept": 0.2669
+      },
+      {
+        "fold": 2,
+        "weights": [
+          0.0941,
+          0.6657,
+          3.0275
+        ],
+        "intercept": 0.0101
+      },
+      {
+        "fold": 3,
+        "weights": [
+          0.0,
+          1.0826,
+          2.651
+        ],
+        "intercept": -0.232
+      },
+      {
+        "fold": 4,
+        "weights": [
+          0.1963,
+          0.6548,
+          3.3214
+        ],
+        "intercept": 0.1456
+      }
+    ]
+  },
+  "generated": "2026-11-20"
+}

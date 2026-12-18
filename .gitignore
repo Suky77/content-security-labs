@@ -1,0 +1,62 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 本地配置与个人环境 =====
+.claude/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+
+# ===== 可重新生成的运行产物 =====
+**/artifacts/
+**/outputs/
+*.npy
+*.npz
+
+# ===== 外部数据集、缓存与大权重（不随归档分发）=====
+**/gpt-2-output-dataset/
+**/UrbanSound8K/
+**/UrbanSound8K.rar
+image-adversarial-mnist/data/
+**/dataset/PennFudanPed/
+**/dataset/pennfudan_yolo/
+**/runs/detect/
+**/models/hf_cache/
+**/models/p3/wav2vec2-base/
+**/dataset/FaceForensics++/extract/
+**/dataset/FaceForensics++/original_sequences/
+**/dataset/FaceForensics++/manipulated_sequences/
+
+# ===== 下载的安装包、压缩包及大型模型文件 =====
+*.whl
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.safetensors
+*.bin
+
+# 归档所需的两个小型 LeNet 实验权重；其余 .pth 仍忽略
+!image-adversarial-mnist/models/
+!image-adversarial-mnist/models/*.pth
+
+# ===== 系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store

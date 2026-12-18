@@ -1,0 +1,5 @@
+# 2026-12 归档复验环境：Python 3.13.9
+ultralytics==8.4.177
+opencv-python==4.11.0.86
+matplotlib==3.10.6
+numpy==2.3.5
