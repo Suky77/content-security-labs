@@ -15,19 +15,6 @@
 
 其中 `four-modality-content-authenticity` 按输入模态独立路由，一次只调用一个检测器，不做跨模态联合判断；它也不是通用 AI 伪造检测器，不能把原数据集成绩外推到任意输入。
 
-## 目录名映射
-
-整理前的名称只在此保留，便于对照旧报告或提交记录；当前文档和命令已使用新名称。
-
-| 原名 | 现名 |
-|---|---|
-| `exp3` | `image-adversarial-mnist` |
-| `exp4` | `face-deepfake-forensics` |
-| `AudioExperiment` | `audio-features-urbansound-cnn` |
-| `ImageProcessingLab` | `hog-yolo-pedestrian-detection` |
-| `TextGenerationLab` | `gpt2-text-generation-detection` |
-| `FinalLab` | `four-modality-content-authenticity` |
-
 ## 环境与数据约定
 
 - 2026-12 归档复验的主环境为 Windows、Python 3.13.9；各实验 `requirements.txt` 记录已核对版本。Face X-Ray 的旧 PyTorch 环境单独使用 Python 3.8.20，见其复现指南。
@@ -37,6 +24,5 @@
 
 ## 归档与隐私
 
-- 实验报告不随本归档提交或上传。已清除本地工具配置、本机绝对路径和内网下载地址；Face X-Ray 日志只替换了路径，判定与数值未改。
 - 样例中的人脸、声音及换脸媒体仅用于课程实验，不得据此识别个人、冒充或用于其他授权范围外的用途。更严格的分发场景应替换为有明确授权的样例。
 - 本仓库不包含可确认的 API 密钥、口令或私钥；若日后加入凭据，应先轮换并移出版本控制，而不是只删除当前文件。
